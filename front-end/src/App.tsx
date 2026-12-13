@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 import { BrowserRouter, Routes, Route, Navigate } from "react-router";
 
@@ -11,6 +12,20 @@ import Payment from "./pages/Admin/Payment";
 import Report from "./pages/Admin/Report";
 
 import "./App.css";
+=======
+import { useState } from 'react'
+import reactLogo from './assets/react.svg'
+// import viteLogo from '/vite.svg'
+import { BrowserRouter, Routes, Route, Link } from "react-router";
+import './App.css'
+import Payment from './pages/Admin/Payment'
+import Customers from './pages/Admin/Customers'
+import Home from './pages/Admin/Home';
+import Applications from './pages/Admin/Applications';
+import Claims from './pages/Admin/Claims';
+import Policies from './pages/Admin/Policies';
+import Report from './pages/Admin/Report';
+>>>>>>> 03a4df23ffae1b55dd0c594a284cc525d5451055
 
 function App() {
   return (
