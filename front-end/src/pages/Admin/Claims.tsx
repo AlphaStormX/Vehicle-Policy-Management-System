@@ -1,7 +1,15 @@
 import React from 'react'
+import Home from './Home';
+import Navbar from '../../components/Navbar';
+import Sidebar from '../../components/Sidebar';
 
-export default function Claims() {
+function Claims() {
   return (
-    <div>Claims</div>
+    <div>
+    
+<h1 style={{ color: "red" }}>Claims</h1>
+    </div>
   )
 }
+
+export default Claims

@@ -2,7 +2,7 @@ import React from 'react'
 
 function Customers() {
   return (
-    <div>Customers</div>
+    <div><h1 style={{ color: "red" }}>Customers</h1></div>
   )
 }
 

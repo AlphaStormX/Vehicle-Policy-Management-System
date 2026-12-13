@@ -2,7 +2,7 @@ import React from 'react'
 
 function Policies() {
   return (
-    <div>Policies</div>
+    <div><h1 style={{ color: "red" }}>Policies</h1></div>
   )
 }
 

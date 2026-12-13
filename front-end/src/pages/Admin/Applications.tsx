@@ -2,6 +2,6 @@ import React from 'react'
 
 export default function Applications() {
   return (
-    <div>Applications</div>
+    <div><h1 style={{ color: "red" }}>Applications</h1></div>
   )
 }

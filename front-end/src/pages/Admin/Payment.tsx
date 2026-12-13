@@ -2,7 +2,7 @@ import React from 'react'
 
 function Payment() {
   return (
-    <div>Payment</div>
+    <div><h1 style={{ color: "red" }}>Payment</h1></div>
   )
 }
 
